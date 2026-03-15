@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Vikash Kumar — Portfolio 2025</title>
+<meta name="description" content="Vikash Kumar — B.Tech CSE student at NIST University. Software Developer, UI/UX Designer & Creative Coder.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23060a10'/%3E%3Ctext x='32' y='46' font-family='sans-serif' font-weight='700' font-size='28' fill='%236ee7f7' text-anchor='middle'%3EVK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- SCROLL PROGRESS -->
+<div id="scroll-progress"></div>
+
+<!-- CURSOR -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- UNIVERSE CANVAS -->
+<canvas id="universe-canvas"></canvas>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-name">Vikash Kumar</div>
+  <div class="loader-sub">Portfolio · 2025</div>
+  <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+</div>
+
+<!-- THEME SWITCHER -->
+<div id="theme-switcher">
+  <div class="theme-dot active" style="background:#6ee7f7" title="Cosmic Cyan"></div>
+  <div class="theme-dot" style="background:#a78bfa" title="Nebula Violet"></div>
+  <div class="theme-dot" style="background:#f472b6" title="Aurora Rose"></div>
+  <div class="theme-dot" style="background:#34d399" title="Stardust Emerald"></div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#about" class="nav-logo">VK</a>
+  <div class="nav-available">
+    <span class="available-dot"></span>
+    <span class="available-text">Available for opportunities</span>
+  </div>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#hobbies">Hobbies</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a class="btn-resume" href="images/My Resume.pdf" download="Vikash_Kumar_Resume.pdf">Resume ↓</a></li>
+  </ul>
+  <div class="nav-hamburger" id="nav-ham"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-text">
+      <span class="about-greeting reveal">Hello, World 👋</span>
+      <h1 class="about-h1 reveal">I'm <span>Vikash Kumar</span></h1>
+      <p class="about-role reveal">Software Developer · UI/UX Designer · Creative Coder</p>
+      <p class="about-bio reveal">A B.Tech Computer Science student at NIST University with a passion for crafting elegant digital experiences. I bridge the gap between thoughtful design and functional code — building interfaces that don't just work, but feel alive. Currently exploring AI-powered systems, full-stack development, and pushing the boundaries of what the web can look and feel like.</p>
+      <div class="about-ctas reveal">
+        <a href="#projects" class="btn-primary">View Work →</a>
+        <a href="#contact" class="btn-outline">Let's Connect</a>
+      </div>
+    </div>
+    <div class="about-photo-wrap reveal">
+      <div class="photo-ring"></div>
+      <div class="photo-ring2"></div>
+      <div class="about-photo-frame">
+        <img src="images/about profile image.png" alt="Vikash Kumar">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <span class="section-label reveal">What I Know</span>
+  <h2 class="section-title reveal">Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card reveal"><div class="skill-icon">🐍</div><div class="skill-name">Python</div></div>
+    <div class="skill-card reveal"><div class="skill-icon">☕</div><div class="skill-name">Java</div></div>
+    <div class="skill-card reveal"><div class="skill-icon">🌐</div><div class="skill-name">HTML / CSS</div></div>
+    <div class="skill-card reveal"><div class="skill-icon">⚡</div><div class="skill-name">C / C++</div></div>
+    <div class="skill-card reveal"><div class="skill-icon" style="background:linear-gradient(135deg,#6ee7f7,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:1.8rem;font-weight:800">✦</div><div class="skill-name">UI / UX Design</div></div>
+    <div class="skill-card reveal"><div class="skill-icon">🎨</div><div class="skill-name">Figma</div></div>
+    <div class="skill-card reveal"><div class="skill-icon">🖌️</div><div class="skill-name">Creative Design</div></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <span class="section-label reveal">What I've Built</span>
+  <h2 class="section-title reveal">Projects</h2>
+
+  <!-- Project 1: Portfolio -->
+  <div class="project-card reveal">
+    <div class="project-img">
+      <img src="images/portfolio_screenshot.png" alt="Personal Portfolio Website Screenshot">
+    </div>
+    <div class="project-info">
+      <div class="project-badge">Live Project · 2025</div>
+      <h3 class="project-title">Personal Portfolio Website</h3>
+      <p class="project-desc">An immersive dark-themed personal portfolio with animated universe canvas background, custom dual-ring cursor, multi-section layout, AI chatbot powered by Claude, and cinematic micro-animations — built from scratch with vanilla HTML, CSS and JavaScript.</p>
+      <div class="tech-pills">
+        <span class="tech-pill">HTML</span>
+        <span class="tech-pill">CSS</span>
+        <span class="tech-pill">JavaScript</span>
+        <span class="tech-pill">Claude API</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 2: UI/UX Design System -->
+  <div class="project-card reveal">
+    <div class="project-img project-img-gradient" style="background:linear-gradient(135deg,#1a0533,#0d1220,#0a2a1f)">
+      <div class="project-mockup">🎨</div>
+    </div>
+    <div class="project-info">
+      <div class="project-badge">Design · 2024</div>
+      <h3 class="project-title">UI/UX Design System</h3>
+      <p class="project-desc">A comprehensive dark-mode design system built in Figma — covering typography scales, color tokens, component library (buttons, cards, modals, inputs), and interaction patterns for modern web applications.</p>
+      <div class="tech-pills">
+        <span class="tech-pill">Figma</span>
+        <span class="tech-pill">UI/UX</span>
+        <span class="tech-pill">Design Tokens</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 3: Algorithm Visualizer -->
+  <div class="project-card reveal">
+    <div class="project-img project-img-gradient" style="background:linear-gradient(135deg,#001a2e,#0d1220,#1a1000)">
+      <div class="project-mockup">⚡</div>
+    </div>
+    <div class="project-info">
+      <div class="project-badge">Academic · 2024</div>
+      <h3 class="project-title">Algorithm Visualizer</h3>
+      <p class="project-desc">An interactive web tool that animates popular sorting and searching algorithms in real time — including Bubble Sort, Merge Sort, Quick Sort, and Binary Search — with adjustable speed controls and step-by-step breakdown.</p>
+      <div class="tech-pills">
+        <span class="tech-pill">JavaScript</span>
+        <span class="tech-pill">HTML Canvas</span>
+        <span class="tech-pill">CSS Animations</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <span class="section-label reveal">My Journey</span>
+  <h2 class="section-title reveal">Education</h2>
+  <div class="edu-cards">
+    <div class="edu-card reveal" data-overlay="overlay-school">
+      <img src="images/tender heart.jpeg" alt="Tender Heart School">
+      <div class="edu-card-scrim"></div>
+      <div class="edu-card-content">
+        <span class="edu-badge badge-cbse">CBSE</span>
+        <h3 class="edu-card-title">10th &amp; 12th</h3>
+      </div>
+    </div>
+    <div class="edu-card reveal" data-overlay="overlay-nist">
+      <img src="images/nist.jpeg" alt="NIST University">
+      <div class="edu-card-scrim"></div>
+      <div class="edu-card-content">
+        <span class="edu-badge badge-btech">B.TECH</span>
+        <h3 class="edu-card-title">Graduation</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION OVERLAY A: SCHOOL -->
+<div class="overlay" id="overlay-school">
+  <div class="overlay-box">
+    <button class="overlay-close">✕</button>
+    <img class="overlay-hero" src="images/tender heart.jpeg" alt="Tender Heart School">
+    <div class="overlay-content">
+      <h2>Tender Heart Sr. Sec. School</h2>
+      <div class="marks-grid">
+        <div class="mark-item"><div class="mark-subject">10th — Total</div><div class="mark-value">547/600</div><div class="mark-year">CBSE 2021</div></div>
+        <div class="mark-item"><div class="mark-subject">Computer Science</div><div class="mark-value">93</div><div class="mark-year">12th · 2023</div></div>
+        <div class="mark-item"><div class="mark-subject">Painting</div><div class="mark-value">96</div><div class="mark-year">12th · 2023</div></div>
+        <div class="mark-item"><div class="mark-subject">English</div><div class="mark-value">89</div><div class="mark-year">12th · 2023</div></div>
+        <div class="mark-item"><div class="mark-subject">Science (Physics)</div><div class="mark-value">79</div><div class="mark-year">12th · 2023</div></div>
+        <div class="mark-item"><div class="mark-subject">Chemistry</div><div class="mark-value">72</div><div class="mark-year">12th · 2023</div></div>
+      </div>
+      <div class="marksheet-imgs">
+        <img src="images/10th marksheet.jpeg" alt="10th Marksheet">
+        <img src="images/11th marksheet.jpeg" alt="12th Marksheet">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- EDUCATION OVERLAY B: NIST -->
+<div class="overlay" id="overlay-nist">
+  <div class="overlay-box">
+    <button class="overlay-close">✕</button>
+    <img class="overlay-hero" src="images/nist.jpeg" alt="NIST University">
+    <div class="overlay-content">
+      <h2>NIST University, Berhampur</h2>
+      <div class="marks-grid">
+        <div class="mark-item"><div class="mark-subject">SGPA (2nd Sem)</div><div class="mark-value">8.14</div><div class="mark-year">2024–2025</div></div>
+        <div class="mark-item"><div class="mark-subject">CGPA</div><div class="mark-value">8.41</div><div class="mark-year">Overall</div></div>
+        <div class="mark-item"><div class="mark-subject">Applied Chemistry</div><div class="mark-value">A</div></div>
+        <div class="mark-item"><div class="mark-subject">Data Structure</div><div class="mark-value">C+</div></div>
+        <div class="mark-item"><div class="mark-subject">Electrical</div><div class="mark-value">B+</div></div>
+        <div class="mark-item"><div class="mark-subject">Design Thinking</div><div class="mark-value">A+</div></div>
+        <div class="mark-item"><div class="mark-subject">Maths II</div><div class="mark-value">B+</div></div>
+        <div class="mark-item"><div class="mark-subject">Yoga</div><div class="mark-value">A</div></div>
+      </div>
+      <div style="margin-top:1.5rem">
+        <a class="btn-primary" href="images/2nd SEM (2) University result.pdf" target="_blank">View Result PDF →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HOBBIES -->
+<section id="hobbies">
+  <div style="padding:6rem 3rem 1rem;max-width:1200px;margin:0 auto;text-align:center">
+    <span class="section-label reveal">Beyond the Screen</span>
+    <h2 class="section-title reveal">Hobbies</h2>
+  </div>
+
+  <!-- Arc Wheel Scene -->
+  <div class="hobby-wheel-scene" id="hobby-wheel-scene">
+    <div class="hobby-card" data-idx="0" data-card-gallery="gallery-drawing"><img src="images/main drawing  image.jpeg" alt="Drawing"><div class="card-hint">🖼 Click to view gallery</div></div>
+    <div class="hobby-card" data-idx="1" data-card-gallery="gallery-photo"><img src="images/main casual photography image.jpeg" alt="Photography"><div class="card-hint">🖼 Click to view gallery</div></div>
+    <div class="hobby-card" data-idx="2" data-card-gallery="gallery-comics"><img src="images/main reading comics image.jpeg" alt="Reading Comics"><div class="card-hint">🖼 Click to view gallery</div></div>
+    <div class="hobby-card" data-idx="3" data-card-gallery="gallery-fitness"><img src="images/main fitness freak image.jpeg" alt="Fitness"><div class="card-hint">🖼 Click to view gallery</div></div>
+    <svg class="hobby-arc-svg" viewBox="0 0 1200 80" preserveAspectRatio="none">
+      <path d="M 0,70 Q 600,0 1200,70" stroke="rgba(110,231,247,0.1)" stroke-width="1.5" fill="none"/>
+    </svg>
+  </div>
+
+  <!-- Info Panel -->
+  <div class="hobby-info-wrap">
+    <div class="hobby-info active" id="hinfo-0">
+      <div class="hobby-info-num">01</div>
+      <h3 class="hobby-big-title">Drawing &amp; Sketching</h3>
+      <p class="hobby-desc-small">Ink on paper — manga-style characters, expressive faces, doodles born during lectures. Every page is a world of its own.</p>
+    </div>
+    <div class="hobby-info" id="hinfo-1">
+      <div class="hobby-info-num">02</div>
+      <h3 class="hobby-big-title">Casual Photography</h3>
+      <p class="hobby-desc-small">A Canon DSLR in hand, chasing golden hours, misty mornings and quiet corners — the world through my lens.</p>
+    </div>
+    <div class="hobby-info" id="hinfo-2">
+      <div class="hobby-info-num">03</div>
+      <h3 class="hobby-big-title">Reading Comics</h3>
+      <p class="hobby-desc-small">Manga, manhwa &amp; webtoons — immersed in art, adventure and stories that stretch the imagination beyond what's possible.</p>
+    </div>
+    <div class="hobby-info" id="hinfo-3">
+      <div class="hobby-info-num">04</div>
+      <h3 class="hobby-big-title">Fitness &amp; Running</h3>
+      <p class="hobby-desc-small">12+ km tracked, daily workouts, sunrise runs — fitness isn't a routine, it's a reset. Every session pushes the previous limit.</p>
+    </div>
+  </div>
+
+<div class="hobbies-nav">
+    <div class="hobbies-dots">
+      <div class="hobby-dot active"></div>
+      <div class="hobby-dot"></div>
+      <div class="hobby-dot"></div>
+      <div class="hobby-dot"></div>
+    </div>
+    <span class="hobbies-counter" id="hobbies-counter">01 / 04</span>
+    <div class="hobbies-arrows">
+      <button class="hobby-arrow" id="hobby-prev">←</button>
+      <button class="hobby-arrow" id="hobby-next">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY: DRAWING -->
+<div class="overlay" id="gallery-drawing">
+  <div class="overlay-box">
+    <button class="overlay-close">✕</button>
+    <div class="overlay-content">
+      <h2>Drawing &amp; Sketching</h2>
+      <div class="gallery-grid gallery-grid-multi">
+        <div class="gallery-img"><img src="images/d (1).jpeg" alt="Drawing 1"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/d (2).jpeg" alt="Drawing 2"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/d (3).jpeg" alt="Drawing 3"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/d (4).jpeg" alt="Drawing 4"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/d (5).jpeg" alt="Drawing 5"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/d (6).jpeg" alt="Drawing 6"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/d (7).jpeg" alt="Drawing 7"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/d (8).jpeg" alt="Drawing 8"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/d (9).jpeg" alt="Drawing 9"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/d (10).jpeg" alt="Drawing 10"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/d (11).jpeg" alt="Drawing 11"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/d (12).jpeg" alt="Drawing 12"><div class="zoom-hint">🔍 Click to expand</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY: PHOTOGRAPHY -->
+<div class="overlay" id="gallery-photo">
+  <div class="overlay-box">
+    <button class="overlay-close">✕</button>
+    <div class="overlay-content">
+      <h2>Casual Photography</h2>
+      <div class="gallery-grid">
+        <div class="gallery-img"><img src="images/p (1).jpeg" alt="Photo 1"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/p (2).jpeg" alt="Photo 2"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/p (6).jpeg" alt="Photo 6"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/p (7).jpeg" alt="Photo 7"><div class="zoom-hint">🔍 Click to expand</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY: COMICS -->
+<div class="overlay" id="gallery-comics">
+  <div class="overlay-box">
+    <button class="overlay-close">✕</button>
+    <div class="overlay-content">
+      <h2>Reading Comics</h2>
+      <div class="comics-grid">
+        <div class="comic-card" data-lightbox data-src="images/r 1.jpeg" data-title="Survival in Magic Academy">
+          <img src="images/r 1.jpeg" alt="Survival in Magic Academy">
+          <div class="zoom-hint">🔍 Click to expand</div>
+          <div class="comic-info">
+            <div class="comic-title">Survival in Magic Academy</div>
+            <button class="like-btn" data-id="r1"><span class="heart">♥</span> <span class="like-count">0</span></button>
+          </div>
+        </div>
+        <div class="comic-card" data-lightbox data-src="images/r 2.jpeg" data-title="Return of Mount Hua Sect">
+          <img src="images/r 2.jpeg" alt="Return of Mount Hua Sect">
+          <div class="zoom-hint">🔍 Click to expand</div>
+          <div class="comic-info">
+            <div class="comic-title">Return of Mount Hua Sect</div>
+            <button class="like-btn" data-id="r2"><span class="heart">♥</span> <span class="like-count">0</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY: FITNESS -->
+<div class="overlay" id="gallery-fitness">
+  <div class="overlay-box">
+    <button class="overlay-close">✕</button>
+    <div class="overlay-content">
+      <h2>Fitness &amp; Running</h2>
+      <div class="gallery-grid">
+        <div class="gallery-img"><img src="images/ff 2.png" alt="Fitness 2"><div class="zoom-hint">🔍 Click to expand</div></div>
+        <div class="gallery-img"><img src="images/main fitness freak image.jpeg" alt="Fitness"><div class="zoom-hint">🔍 Click to expand</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+  <button id="lightbox-close">✕</button>
+  <img id="lightbox-img" src="" alt="">
+  <div id="lightbox-title"></div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <span class="section-label reveal">Get In Touch</span>
+  <h2 class="section-title reveal">Contact</h2>
+  <div class="contact-grid">
+    <a class="contact-card reveal" href="https://mail.google.com/mail/?view=cm&to=vikash2662005@gmail.com" target="_blank" rel="noopener">
+      <div class="contact-icon">✉️</div>
+      <div class="contact-platform">Gmail</div>
+      <div class="contact-handle">vikash2662005@gmail.com</div>
+      <span class="contact-arrow">→</span>
+    </a>
+    <a class="contact-card reveal" href="https://www.linkedin.com/in/vikash-kumar-6626b332b" target="_blank" rel="noopener">
+      <div class="contact-icon">💼</div>
+      <div class="contact-platform">LinkedIn</div>
+      <div class="contact-handle">vikash-kumar-6626b332b</div>
+      <span class="contact-arrow">→</span>
+    </a>
+    <a class="contact-card reveal" href="https://github.com/Vikash-Kumar-26" target="_blank" rel="noopener">
+      <div class="contact-icon">🐙</div>
+      <div class="contact-platform">GitHub</div>
+      <div class="contact-handle">Vikash-Kumar-26</div>
+      <span class="contact-arrow">→</span>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Crafted with ✦ by <strong>Vikash Kumar</strong> · 2025</p>
+</footer>
+
+<!-- CHATBOT -->
+<button id="chat-btn" title="Chat with VK Assistant">🤖</button>
+<div id="chat-panel">
+  <div class="chat-header">
+    <div class="chat-avatar">🤖</div>
+    <div>
+      <div class="chat-name">VK Assistant</div>
+      <div class="chat-status" id="chat-status-label">● Powered by Claude</div>
+    </div>
+  </div>
+  <div class="chat-messages" id="chat-messages">
+    <div class="msg bot">Hi! I'm VK Assistant. Ask me anything about Vikash — his skills, education, hobbies, or how to reach him! 🚀</div>
+  </div>
+  <!-- Inline API key setup (shown until key is set) -->
+  <div class="chat-apikey-row" id="chat-apikey-row">
+    <input id="chat-apikey-input" type="password" placeholder="Paste Anthropic API key (sk-ant-...)">
+    <button id="chat-apikey-save">Set Key</button>
+  </div>
+  <div class="chat-input-row" id="chat-input-row" style="display:none">
+    <input id="chat-input" type="text" placeholder="Ask something about Vikash...">
+    <button id="chat-send">Send</button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

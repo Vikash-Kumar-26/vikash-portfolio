@@ -1,0 +1,6 @@
+{
+  "apiKey": "AQ.Ab8RN6IwgBDwBEjOM0jqCVi4DD6VWWfzga3MCx6rEjnRbzaptQ",
+  "projectId": "10624738850749464505",
+  "port": 3456,
+  "allowedOrigins": ["antigravity://app"]
+}
